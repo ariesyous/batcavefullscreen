@@ -1,0 +1,27 @@
+Batcave Fullscreen for Chrome
+
+Load it once
+------------
+1. Press F11 to leave fullscreen if needed. Open chrome://extensions in a new tab.
+2. Turn on Developer mode, then click Load unpacked.
+3. Select the Batcave Fullscreen folder (the folder containing manifest.json).
+   If you downloaded the ZIP, extract it first.
+4. Refresh your Batcave comic tab. In Batcave's Settings, use Spread as the
+   Reading Mode and Fit Height under Image Width. Then press F11.
+
+Reading
+-------
+The pages use the full available height when they fit side by side. The picker
+stays in the lower-left corner. Point at the top edge or Tab into the toolbar to
+show Batcave's controls. Use the arrow keys as usual to turn pages.
+
+The pages keep their original proportions, so a spread narrower than your
+monitor will still have black space on the sides. For normal reading or comments,
+leave fullscreen with F11. To turn the fix off, disable Batcave Fullscreen in
+chrome://extensions and refresh the comic tab.
+
+Keep the loaded folder in place. The extension is just a stylesheet for
+Batcave reader pages, with no scripts or data collection.
+
+Chrome's official setup guide:
+https://developer.chrome.com/docs/extensions/get-started/tutorial/hello-world#load-unpacked

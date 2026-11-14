@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Batcave Fullscreen",
+  "version": "1.0.1",
+  "description": "Use the full screen height for Batcave's two-page reader and keep the page picker handy.",
+  "content_scripts": [
+    {
+      "matches": [
+        "https://batcave.biz/reader/*",
+        "https://www.batcave.biz/reader/*"
+      ],
+      "css": ["reader.css"],
+      "run_at": "document_start"
+    }
+  ]
+}

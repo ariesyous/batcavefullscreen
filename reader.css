@@ -1,0 +1,62 @@
+@layer batcave-fullscreen {
+  /* Chrome F11 and Batcave's Fullscreen API button are separate modes. */
+  @media (display-mode: fullscreen) {
+    html:has(.reader-root > .reader-view.spread-mode.fit-height) {
+      --batcave-fullscreen-active: yes;
+      scrollbar-width: none !important;
+    }
+  }
+  html:fullscreen:has(.reader-root > .reader-view.spread-mode.fit-height) {
+    --batcave-fullscreen-active: yes;
+    scrollbar-width: none !important;
+  }
+
+  @container style(--batcave-fullscreen-active: yes) {
+    body {
+      /* Keep Batcave's page-turn scroll from shifting the spread offscreen. */
+      overflow: hidden !important;
+    }
+    /* Take the toolbars out of the layout while keeping them interactive. */
+    .reader-root > .header {
+      position: fixed !important;
+      inset-inline: 0 !important;
+      top: 0 !important;
+      translate: 0 calc(-100% + 8px) !important;
+      opacity: 0 !important;
+    }
+    .reader-root > .header:is(:hover, :has(:focus-visible)) {
+      translate: none !important;
+      opacity: 1 !important;
+    }
+    .reader-root > .nav {
+      position: fixed !important;
+      inset: auto auto 0 0 !important;
+      width: max-content !important;
+      max-width: 100% !important;
+    }
+    .reader-root > .reader-view.spread-mode.fit-height {
+      box-sizing: border-box !important;
+      /* Keep the spread in flow so the comments and footer start below it. */
+      width: 100% !important;
+      height: 100dvh !important;
+      max-height: none !important;
+      padding: 0 !important;
+      align-items: center !important;
+    }
+    .reader-view.spread-mode.fit-height > .reader__item-wrap.active {
+      min-width: 0 !important;
+      min-height: 0 !important;
+      border-radius: 0 !important;
+    }
+    .reader-view.spread-mode.fit-height > .reader__item-wrap.active > img.reader__item {
+      display: block !important;
+      width: auto !important;
+      height: auto !important;
+      min-width: 0 !important;
+      max-width: 100% !important;
+      max-height: 100dvh !important;
+      border-radius: 0 !important;
+      object-fit: contain !important;
+    }
+  }
+}
