@@ -11,16 +11,16 @@ A browser extension for Chrome and Firefox that makes two-page spreads use the f
 
 Keep the extracted folder in place after loading it.
 
-## Load in Firefox
+## Install in Firefox
 
 Requires desktop Firefox 151 or newer.
 
-1. Download `Batcave.Fullscreen.Firefox.xpi` from [Releases](https://github.com/ariesyous/batcavefullscreen/releases/latest).
-2. Open `about:debugging#/runtime/this-firefox` in Firefox.
-3. Click **Load Temporary Add-on** and select the downloaded XPI.
+1. Download `Batcave.Fullscreen.Firefox.Signed.xpi` from [Releases](https://github.com/ariesyous/batcavefullscreen/releases/latest).
+2. Open `about:addons` in Firefox.
+3. Click the gear, choose **Install Add-on From File**, select the XPI, and click **Add**.
 4. Refresh your Batcave reader tab if it was already open.
 
-Firefox removes temporary add-ons when it restarts. A permanent install requires [Mozilla signing](https://extensionworkshop.com/documentation/publish/signing-and-distribution-overview/).
+Mozilla signed this build for self-distribution. It stays installed after Firefox restarts.
 
 ## Use the extension
 
